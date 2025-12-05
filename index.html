@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>phonix</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <!-- NAVBAR (مشترك) -->
+  <header class="navbar">
+    <div class="brand">
+      <img src="C:\Users\King\Desktop\LOGOPHONE.png" alt="MobileFix Logo" class="logo" />
+      <div>
+        <h1>PHONIX</h1>
+        <p class="subtitle">إكسسوارات وصيانة الموبايل </p>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html" class="nav-link active">الرئيسية</a>
+      <a href="products.html" class="nav-link">المنتجات</a>
+      <a href="repair.html" class="nav-link">طلب صيانة</a>
+      <a href="admin.html" class="nav-link">لوحة التحكم</a>
+      <a href="cart.html" class="nav-link cart-link">سلة (<span id="cart-count-header">0</span>)</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h2>مرحبا بك في PHONIX Store</h2>
+        <p>تسوّق إكسسوارات أصلية واطلب خدمة صيانة بسهولة. جودة — سرعة — ثقة.</p>
+        <div class="hero-actions">
+          <a class="btn" href="products.html">تصفح المنتجات</a>
+          <a class="btn ghost" href="repair.html">طلب صيانة الآن</a>
+        </div>
+        <div class="features">
+          <div class="feature">
+            <h4>منتجات أصلية</h4>
+            <p>اختيارات مختارة بعناية</p>
+          </div>
+          <div class="feature">
+            <h4>خدمة صيانة سريعة</h4>
+            <p>استلام وتسليم محترف</p>
+          </div>
+          <div class="feature">
+            <h4>دعم محلي</h4>
+            <p>تواصل سريع ومباشر</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="C:\Users\King\Desktop\phone1.png" alt="Hero" />
+      </div>
+    </section>
+
+    <section class="section quick-products">
+      <h3>أحدث المنتجات</h3>
+      <div id="quick-products-grid" class="grid"></div>
+      <div style="margin-top:12px;">
+        <a class="btn" href="products.html">عرض كل المنتجات</a>
+      </div>
+    </section>
+
+    <section class="section about card">
+      <h3>about us </h3>
+      <p>PHONIX هو متجر متخصص في بيع الهواتف، الإكسسوارات وقطع الغيار، مع تقديم خدمة صيانة سريعة وموثوقة. نضمن لعملائنا منتجات أصلية وتجربة تسوق سهلة وآمنة، مع دعم محلي مباشر لكل احتياجاتك.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© MobileFix Store — مشروع تخرج. صممه Ahmed Gamal</p>
+  </footer>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // عرض 6 منتجات سريعة في الصفحة الرئيسية
+    document.addEventListener("DOMContentLoaded", () => {
+      renderQuickProducts(6);
+      updateCartCountHeader();
+    });
+  </script>
+</body>
+</html>
